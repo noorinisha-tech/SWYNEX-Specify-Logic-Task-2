@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,Python reference check; exhaustive vector T08
+T02,Missing or empty input field,Reject row; no output evaluated,Rejected by schema/completeness rule,PASS,Validator reports missing/empty field
+T03,Constraint violation: input_a=2 (not binary),Reject row; no output evaluated,Rejected by binary constraint,PASS,Validator reports non-binary field

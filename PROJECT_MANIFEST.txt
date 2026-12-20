@@ -1,0 +1,6 @@
+Verilog internship submission package
+Core RTL: rtl/digital_controller.v
+Testbench: tb/tb_digital_controller.v
+Report: docs/submission-report.pdf
+Important: CSV inputs reconstructed from screenshots; not the original CSV attachments.
+Important: HDL simulator run remains to be performed by student; Python validator log is included.
